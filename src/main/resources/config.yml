@@ -1,4 +1,0 @@
-ip-session:
-  enabled: true
-security:
-  max-attempts: 5

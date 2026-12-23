@@ -1,6 +1,0 @@
-name: RecXMCAuth
-version: 1.0.0
-main: com.recxmc.auth.RecXMCAuth
-api-version: '1.21.11'
-author: RecXMC
-description: Native-dialog authentication for RecXMC.
