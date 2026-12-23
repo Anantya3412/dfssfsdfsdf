@@ -1,0 +1,15 @@
+name: RecXMCAuth
+version: 1.3.4
+main: com.recxmc.auth.RecXMCAuth
+api-version: '1.21.11'
+author: RecXMC
+description: Native-dialog authentication with a dedicated void End-style auth world.
+commands:
+  recxmcauth:
+    description: RecXMCAuth administration
+    usage: /recxmcauth <setlocation|gotoauth|reload>
+    permission: recxmcauth.admin
+permissions:
+  recxmcauth.admin:
+    description: Allows managing RecXMCAuth
+    default: op
