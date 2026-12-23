@@ -1,0 +1,19 @@
+ip-session:
+  enabled: true
+
+# Dedicated authentication dimension. This is a separate world, not your real End.
+# The plugin creates it as an empty void world using the End dimension effects.
+auth-world:
+  name: recxmc_auth
+  spawn:
+    x: 0.5
+    y: 100.0
+    z: 0.5
+    yaw: 0.0
+    pitch: 0.0
+
+# Players are sent here after successful authentication if no saved official-world location exists.
+official-world: world
+
+security:
+  max-attempts: 5
