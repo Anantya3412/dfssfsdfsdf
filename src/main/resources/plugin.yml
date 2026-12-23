@@ -1,0 +1,22 @@
+name: RecXMCAuth
+version: 1.4.0
+main: com.recxmc.auth.RecXMCAuth
+api-version: '1.21.11'
+author: RecXMC
+description: Native-dialog authentication with a dedicated void End-style auth world.
+commands:
+  recxmcauth:
+    description: RecXMCAuth administration
+    usage: /recxmcauth <setlocation|gotoauth|reload>
+    permission: recxmcauth.admin
+  unregister:
+    description: Unregister your RecXMC account using a confirmation dialog
+    usage: /unregister
+  changepassword:
+    description: Change your RecXMC account password using a secure dialog
+    usage: /changepassword
+    aliases: [changepass, changepw]
+permissions:
+  recxmcauth.admin:
+    description: Allows managing RecXMCAuth
+    default: op
